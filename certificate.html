@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Благодарственная грамота</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background: linear-gradient(135deg, #0b0b0b, #1a1a1a, #0b0b0b);
+    min-height: 100vh;
+}
+
+/* ===== ВНЕШНЯЯ РАМКА ===== */
+.frame-outer {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 16px;
+    background: linear-gradient(135deg, #d4af37, #f1dc7a, #d4af37);
+    box-shadow: 0 0 30px rgba(212,175,55,0.35);
+}
+
+/* ===== ВНУТРЕННЯЯ РАМКА ===== */
+.frame-inner {
+    padding: 14px;
+    border: 3px solid #8b0000;
+    background: #fdfaf4;
+}
+
+/* ===== ГРАМОТА ===== */
+.certificate {
+    position: relative;
+    padding: 45px 50px 70px;
+    border: 2px solid #b00000;
+    background: #fefcf7;
+    overflow: hidden;
+}
+
+/* ===== ВОДЯНОЙ ЗНАК ===== */
+.certificate::before {
+    content: "МИНИСТЕРСТВО ОБОРОНЫ РФ";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 42px;
+    color: rgba(120,0,0,0.06);
+    white-space: nowrap;
+}
+
+/* ===== ШАПКА ===== */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header img {
+    width: 100px;
+}
+
+.header h1 {
+    font-size: 26px;
+    text-transform: uppercase;
+    margin: 15px 0 5px;
+}
+
+.header h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* ===== ТЕКСТ ===== */
+.text {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.name {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 25px 0;
+    text-transform: uppercase;
+}
+
+/* ===== НИЖНЯЯ ЧАСТЬ ===== */
+.footer {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 18px;
+}
+
+/* ===== ШТАМП ===== */
+.stamp {
+    position: absolute;
+    right: 70px;
+    bottom: 60px;
+    width: 160px;
+    opacity: 0.85;
+}
+
+/* ===== КНОПКА НАЗАД ===== */
+.back {
+    text-align: center;
+    margin: 35px;
+}
+
+.back a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 14px 40px;
+    font-weight: bold;
+    color: #000;
+    background: linear-gradient(135deg, #d4af37, #f1dc7a, #d4af37);
+    border: 2px solid #d4af37;
+}
+
+.back a:hover {
+    background: #000;
+    color: #d4af37;
+}
+
+/* ===== АДАПТАЦИЯ ===== */
+@media (max-width: 600px) {
+    .frame-outer {
+        margin: 15px;
+    }
+
+    .certificate {
+        padding: 28px 25px 90px;
+    }
+
+    .stamp {
+        width: 120px;
+        right: 30px;
+        bottom: 40px;
+    }
+
+    .text {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="frame-outer">
+<div class="frame-inner">
+<div class="certificate">
+
+    <div class="header">
+        <img src="gerb.png" alt="Герб">
+        <h1>Благодарственная грамота</h1>
+        <h2>Министерство обороны Российской Федерации</h2>
+    </div>
+
+    <div class="text">
+        Настоящей грамотой выражается благодарность
+    </div>
+
+    <div class="name">
+        Пенькову Денису Сергеевичу<br>
+        город Магнитогорск
+    </div>
+
+    <div class="text">
+        за добросовестное исполнение обязанностей военной службы,
+        личную отвагу, высокий уровень дисциплины и профессионализм,
+        проявленные при выполнении задач вблизи государственной границы
+        Российской Федерации.
+
+        <br><br>
+
+        Отмечаются решительные и грамотные действия,
+        в том числе при обнаружении и уничтожении
+        беспилотного летательного аппарата.
+
+        <br><br>
+
+        Отдельная благодарность выражается родителям
+        за воспитание достойного защитника Отечества.
+    </div>
+
+    <div class="footer">
+        <div>Дата: <strong>30.04.2026</strong></div>
+        <div>_____________________<br>(подпись)</div>
+    </div>
+
+    <!-- ШТАМП -->
+    <img src="stamp.png" alt="Печать" class="stamp">
+
+</div>
+</div>
+</div>
+
+<div class="back">
+    <a href="index.html">← Вернуться на сайт</a>
+</div>
+
+</body>
+</html>

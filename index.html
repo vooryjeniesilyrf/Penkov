@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Официальная благодарность</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background: linear-gradient(135deg, #0b0b0b, #1a1a1a, #0b0b0b);
+    color: #f0e6b0;
+}
+
+/* ===== ШАПКА ===== */
+.header-site {
+    background: #000;
+    border-bottom: 3px solid #d4af37;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header-site h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+    color: #d4af37;
+}
+
+.header-site p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #e6d27a;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+.site {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 40px;
+    background: #111;
+    border: 2px solid #d4af37;
+    box-shadow: 0 0 25px rgba(212,175,55,0.25);
+}
+
+/* ===== ПРОФИЛЬ ===== */
+.profile {
+    display: flex;
+    gap: 35px;
+    align-items: flex-start;
+}
+
+.photo {
+    flex: 0 0 230px;
+    text-align: center;
+}
+
+.photo img {
+    width: 100%;
+    border: 3px solid #d4af37;
+    box-shadow: 0 0 15px rgba(212,175,55,0.4);
+}
+
+.caption {
+    margin-top: 12px;
+}
+
+.caption strong {
+    display: block;
+    font-size: 18px;
+    color: #d4af37;
+}
+
+.caption em {
+    font-style: normal;
+    color: #e6d27a;
+}
+
+/* ===== ТЕКСТОВЫЕ БЛОКИ ===== */
+.section {
+    margin-top: 35px;
+}
+
+.section h2 {
+    font-size: 24px;
+    color: #d4af37;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #d4af37;
+    padding-bottom: 6px;
+}
+
+.section p {
+    font-size: 19px;
+    line-height: 1.65;
+    text-align: justify;
+}
+
+/* ===== СПИСОК ===== */
+ul {
+    margin-top: 15px;
+    padding-left: 22px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* ===== ЦИТАТА ===== */
+.quote {
+    margin: 40px 0;
+    padding: 25px;
+    border-left: 4px solid #d4af37;
+    background: #0c0c0c;
+    font-size: 20px;
+    font-style: italic;
+    color: #f5e9b8;
+}
+
+/* ===== КНОПКА ===== */
+.btn-wrap {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 44px;
+    font-size: 18px;
+    text-decoration: none;
+    color: #000;
+    background: linear-gradient(135deg, #d4af37, #f1dc7a, #d4af37);
+    border: 2px solid #d4af37;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #000;
+    color: #d4af37;
+}
+
+/* ===== ПОДВАЛ ===== */
+.footer-site {
+    text-align: center;
+    font-size: 15px;
+    padding: 25px;
+    color: #bfae5a;
+}
+
+/* ===== АДАПТАЦИЯ ===== */
+@media (max-width: 700px) {
+    .profile {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .site {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .section p, ul li {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ШАПКА -->
+<div class="header-site">
+    <h1>Официальная благодарность</h1>
+    <p>За добросовестную службу и проявленное мужество</p>
+</div>
+
+<!-- КОНТЕНТ -->
+<div class="site">
+
+    <!-- ПРОФИЛЬ -->
+    <div class="profile">
+        <div class="photo">
+            <img src="fighter.jpg" alt="Фото бойца">
+            <div class="caption">
+                <strong>Пеньков Денис Сергеевич</strong>
+                <em>рядовой</em>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Общая информация</h2>
+            <p>
+                Настоящая страница создана в знак официального признания
+                заслуг военнослужащего за добросовестное исполнение
+                обязанностей, высокий уровень дисциплины и личную
+                ответственность при выполнении служебных задач.
+            </p>
+        </div>
+    </div>
+
+    <!-- ЗАСЛУГИ -->
+    <div class="section">
+        <h2>За что выражена благодарность</h2>
+        <ul>
+            <li>Добросовестное несение военной службы</li>
+            <li>Проявление мужества и выдержки</li>
+            <li>Выполнение задач вблизи государственной границы</li>
+            <li>Грамотные и решительные действия при обнаружении БПЛА</li>
+            <li>Высокий уровень личной дисциплины</li>
+        </ul>
+    </div>
+
+    <!-- ЦИТАТА -->
+    <div class="quote">
+        «Служба Отечеству — это не только обязанность,
+        но и честь, требующая мужества, верности долгу
+        и полной самоотдачи».
+    </div>
+
+    <!-- РОДИТЕЛИ -->
+    <div class="section">
+        <h2>Слова признательности родителям</h2>
+        <p>
+            Отдельные слова благодарности выражаются родителям
+            за воспитание достойного гражданина Российской Федерации,
+            проявляющего уважение к воинскому долгу,
+            дисциплину и преданность своей стране.
+        </p>
+    </div>
+
+    <!-- КНОПКА -->
+    <div class="btn-wrap">
+        <a href="certificate.html" class="btn">
+            Открыть благодарственную грамоту
+        </a>
+    </div>
+
+</div>
+
+<div class="footer-site">
+    © Благодарственная страница
+</div>
+
+</body>
+</html>
